@@ -36,3 +36,7 @@
 
 ### 7. Production README (01/21/2021)
 
+### Bonus 1 - Search messages by user/message body
+* Users will be able to search messages sent by other users
+* Users will be able to search messages by the message body
+
