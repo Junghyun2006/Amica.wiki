@@ -10,7 +10,7 @@
 | created_at      | datetime  | not null                  | Automatically generated timestamp |
 | updated_at      | datetime  | not null                  | Automatically generated timestamp |
 
-* index on `email, unique true`
-* index on `username, unique true`
-* index on `session_token, unique true`
+* index on `email, unique: true`
+* index on `username, unique: true`
+* index on `session_token, unique: true`
 
