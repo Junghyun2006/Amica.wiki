@@ -42,7 +42,7 @@
 * index on `server_id`
 * `server_id` references `server`
 
-# Friends
+### friends
 | Column name | Data Type | Details                        | Description                       |
 |-------------|-----------|--------------------------------|-----------------------------------|
 | id          | integer   | not null, primary key          | id of friendship between users    |
@@ -53,3 +53,16 @@
 
 * `user_id, friend_id` references `users`
 * index on `user_id, friend_id`
+
+### subscription
+| Column name | Data Type | Details                        | Description                       |
+|-------------|-----------|--------------------------------|-----------------------------------|
+| id          | integer   | not null, primary key          | id of user subscription to server |
+| server_id   | integer   | not null, indexed, foreign key | id of Server                      |
+| user_id     | integer   | not null, indexed, foreign key | id of user                        |
+| created_at  | datetime  | not null                       | Automatically generated timestamp |
+| updated_at  | datetime  | not null                       | Automatically generated timestamp |
+
+* `server_id` references `servers`
+* `user_id` references `users`
+* index on `server_id, user_id`
