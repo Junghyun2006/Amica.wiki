@@ -30,7 +30,6 @@
 ### 6. Direct Messaging via private servers (1/28/2021, 2 days)'
 * Users can add/delete friends
 * Users can send direct messages to other users
-* Users can pin messages
 * Messages are stored and saved within each private message server and can be searched
 
 ### 7. Production README (01/21/2021)
