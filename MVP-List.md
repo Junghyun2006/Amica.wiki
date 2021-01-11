@@ -28,7 +28,8 @@
 * Messages are sent to all users that are part of the server
 * Messages are stored and saved within each channel and can be searched
 
-### 6. Direct Messaging via private servers (1/28/2021, 2 days)
+### 6. Direct Messaging via private servers (1/28/2021, 2 days)'
+* Users can add/delete friends
 * Users can send direct messages to other users
 * Users can pin messages
 * Messages are stored and saved within each private message server and can be searched
