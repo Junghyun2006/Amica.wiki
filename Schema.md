@@ -67,14 +67,16 @@
 * `user_id` references `users`
 * index on `server_id, user_id`
 
-### messages
-| Column name  | Data Type | Details                        | Description                       |
-|--------------|-----------|--------------------------------|-----------------------------------|
-| id           | integer   | not null, primary key          | id of message                     |
-| creator_id   | integer   | not null, indexed, foreign key | id of creator of the message      |
-| message_body | text      | not null                       | body of message                   |
-| created_at   | datetime  | not null                       | Automatically generated timestamp |
-| updated_at   | datetime  | not null                       | Automatically generated timestamp |
+### channel_messages
+| Column name  | Data Type | Details                        | Description                             |
+|--------------|-----------|--------------------------------|-----------------------------------------|
+| id           | integer   | not null, primary key          | id of message                           |
+| creator_id   | integer   | not null, indexed, foreign key | id of creator of the message            |
+| channel_id   | integer   | not null, indexed, foreign key | id of channel where the message is sent |
+| message_body | text      | not null                       | body of message                         |
+| created_at   | datetime  | not null                       | Automatically generated timestamp       |
+| updated_at   | datetime  | not null                       | Automatically generated timestamp       |
 
 * `creator_id` references `users`
-* index on `creator_id`
+* `channel_id` references `channels`
+* index on `creator_id, channel_id`
