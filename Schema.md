@@ -54,7 +54,7 @@
 * `user_id, friend_id` references `users`
 * index on `user_id, friend_id`
 
-### subscription
+### subscriptions
 | Column name | Data Type | Details                        | Description                       |
 |-------------|-----------|--------------------------------|-----------------------------------|
 | id          | integer   | not null, primary key          | id of user subscription to server |
