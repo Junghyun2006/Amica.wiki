@@ -13,7 +13,7 @@
 * index on `email, unique: true`
 * index on `username, unique: true`
 * index on `session_token, unique: true`
-* avatars - ActiveStorage
+* avatar - ActiveStorage
 
 ### servers
 | Column name | Data Type | Details                        | Description                       |
