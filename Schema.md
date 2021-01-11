@@ -51,5 +51,5 @@
 | created_at  | datetime  | not null                       | Automatically generated timestamp |
 | updated_at  | datetime  | not null                       | Automatically generated timestamp |
 
-`user_id, friend_id` references `users`
-index on `user_id, friend_id`
+* `user_id, friend_id` references `users`
+* index on `user_id, friend_id`
