@@ -19,7 +19,6 @@
 * Hosts of server can create channel category
 * Hosts can create a channel under their desired category
 * Hosts of server can delete/rename the server
-* Hosts of server can pin messages
 * Hosts have an option between voice/text channel
 
 
