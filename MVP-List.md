@@ -8,6 +8,7 @@
 ### 3. Servers (1/22/2021, 2 days)
 * Users can create and join public/private Servers
 * Once a user adds/creates a server, the server should pop up on the server list
+* Users can set an image for their server
 * Displays servers Users are part of
 * Users can invite other users to their server
 * Users can group and rearrange servers into subgroups
