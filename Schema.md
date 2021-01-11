@@ -67,7 +67,7 @@
 * `user_id` references `users`
 * index on `server_id, user_id`
 
-###messages
+### messages
 | Column name  | Data Type | Details                        | Description                       |
 |--------------|-----------|--------------------------------|-----------------------------------|
 | id           | integer   | not null, primary key          | id of message                     |
