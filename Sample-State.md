@@ -26,7 +26,7 @@
         },
         friends: {
             1: {not sure what do here for relational data}
-        }
+        },
         servers: {
             1: {
                 id: 1,
