@@ -5,21 +5,18 @@
             1: {
                 id: 1,
                 username: "crystics",
-                alias: 'jung park',
                 tag: 1111,
                 avatar: null (ActiveStorage)
             },
             2: {
                 id: 2,
                 username: "appacademy",
-                alias: 'AAcademy',
                 tag: 2222,
                 avatar: null (ActiveStorage)
             },
             3: {
                 id: 3,
-                username: "helloworld"
-                alias: 'hello',
+                username: "helloworld",
                 tag: 3333,
                 avatar: null (ActiveStorage)
             }
