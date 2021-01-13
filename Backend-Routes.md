@@ -27,9 +27,9 @@
 
 ### `direct_messages`
 - `GET /api/direct_messages` - return a list of direct messages
-- POST /api/direct_messages - create a new direct_message
-- PATCH /api/direct_messages/:id - edit direct_message 
-- DELETE /api/direct_messages/:id - delete direct_message
+- `POST /api/direct_messages` - create a new direct_message
+- `PATCH /api/direct_messages/:id` - edit direct_message 
+- `DELETE /api/direct_messages/:id` - delete direct_message
 
 ### `friends`
 - `POST /api/friends` - add friend
