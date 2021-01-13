@@ -1,39 +1,39 @@
 ### `users`
 - `GET /api/users` - returns the searched user information
-- `GET /api/users/:id` - returns the users profile
+- `GET /api/users/:id` - returns the user's profile
 - `POST /api/users` - signs up user
 
 ### `session`
-- `POST /api/session` - log in
-- `DELETE /api/session` - log out
+- `POST /api/session` - sign-in user
+- `DELETE /api/session` - sign-out user
 
 ### `servers`
 - `GET /api/servers` - returns the searched server information
-- `POST /api/servers` - creates a new server
+- `POST /api/servers` - create a new server
 - `PATCH /api/servers/:id` - edit server information
 - `DELETE /api/servers/:id` - deletes server
 
 ### `channels`
-- `Get /api/channels` - return list of channels
-- `POST /api/channels` - creates a new channel
+- `Get /api/channels` - returns a list of channels
+- `POST /api/channels` - create a new channel
 - `PATCH /api/channels/:id` - edit channel information
-- `DELETE /api/channels/:id` - delete channels
+- `DELETE /api/channels/:id` - delete channel
 
 ### `channel_messages`
-- `GET /api/channel_messages` - return list of channel messages
-- `POST /api/channel_messages` - creates a new channel_message
-- `PATCH /api/channel_messages/:id` - edit channel_message information
+- `GET /api/channel_messages` - returns a list of channel messages
+- `POST /api/channel_messages` - create a new channel_message
+- `PATCH /api/channel_messages/:id` - edit channel_message 
 - `DELETE /api/channel_messages/:id` - delete channel_message
 
 ### `direct_messages`
-- `GET /api/direct_messages` - return a list direct messages
-- POST /api/direct_messages - creates a new direct_message
-- PATCH /api/direct_messages/:id - edit direct_message information
+- `GET /api/direct_messages` - return a list of direct messages
+- POST /api/direct_messages - create a new direct_message
+- PATCH /api/direct_messages/:id - edit direct_message 
 - DELETE /api/direct_messages/:id - delete direct_message
 
 ### `friends`
-- `POST /api/friends` - add a friend
-- `DELETE /api/friends/:id` - delete a friend
+- `POST /api/friends` - add friend
+- `DELETE /api/friends/:id` - delete friend
 
 
 ### `subscriptions`
