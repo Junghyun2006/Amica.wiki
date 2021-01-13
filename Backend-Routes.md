@@ -41,8 +41,7 @@
 - `DELETE /api/subscriptions/:id` - unsubscribe to a server
 
 *How do I set up backend routing for relational data?
-
-1     Return all channels for a specific server
+1.    Return all channels for a specific server
 1.    Return all subscriptions for a specific server
 1.    Return all channel messages for a specific channel
 1.    Return all direct messages for a specific conversation between two users
