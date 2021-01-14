@@ -5,11 +5,11 @@
 * `/signup`
   * `SessionForm`
 * `/@me`
-  * `Nav`
-    * `ServerList`
-    * `SearchBar`
-    * `DirectMessageList`
-    * `FriendList`
+  * `ServerList`
+  * `SearchBar`
+  * `DirectMessageList`
+  * `FriendList`
+
 * `/servers/:server_id`
   * `SubscriptionList`
 
