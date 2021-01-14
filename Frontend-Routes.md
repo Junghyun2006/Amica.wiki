@@ -20,7 +20,7 @@
   * `SettingsContainer`
 
 * `/servers/discovery`
-  * ServerIndexItem
+  * `ServerIndexItem`
 
 * `/servers/:server_id/:channel_id`
   * `ChannelContainer`
