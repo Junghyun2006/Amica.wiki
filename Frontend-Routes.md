@@ -1,27 +1,27 @@
-`* /`
-  * Splash
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /@me
-  * Nav
-    * ServerList
-    * SearchBar
-    * DirectMessageList
-    * FriendList
-* /servers/:server_id
-  * SubscriptionList
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/@me`
+  * `Nav`
+    * `ServerList`
+    * `SearchBar`
+    * `DirectMessageList`
+    * `FriendList`
+* `/servers/:server_id`
+  * `SubscriptionList`
 
-* /servers/new
-  * ServersForm
+* `/servers/new`
+  * `ServersForm`
 
-* /servers/settings
-  * SettingsContainer
+* `/servers/settings`
+  * `SettingsContainer`
 
-* /servers/discovery
+* `/servers/discovery`
   * ServerIndexItem
 
-* /servers/:server_id/:channel_id
-  * ChannelContainer
+* `/servers/:server_id/:channel_id`
+  * `ChannelContainer`
 
