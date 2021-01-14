@@ -25,3 +25,9 @@
 * `/servers/:server_id/:channel_id`
   * `ChannelContainer`
 
+* `/@me/direct_message:id`
+  * `DirectMessageContainer`
+    * `DirectMessageForm`
+
+
+
