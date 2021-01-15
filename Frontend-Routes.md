@@ -26,10 +26,11 @@
 * `/servers/:server_id/channels/:channel_id`
   * `ChannelContainer`
     * `ChannelMessageContainer`
-    * `ChannelMessageForm`
+    * `MessageForm`
 
 * `/@me/:conversationId`
   * `ConverstaionContainer`
+    * `ConverstaionMessageContainer`
     * `MessageForm`
 
 
