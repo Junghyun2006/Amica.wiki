@@ -44,7 +44,7 @@
 * `server_id` references `server`
 
 ### friends
-| Column name | Data Type | Details                        | Description                       |
+| Column Name | Data Type | Details                        | Description                       |
 |-------------|-----------|--------------------------------|-----------------------------------|
 | id          | integer   | not null, primary key          | id of friendship between users    |
 | user_id     | integer   | not null, indexed, foreign key | id of User                        |
@@ -69,13 +69,20 @@
 * index on `server_id, user_id`
 * index on  `[sub_poly_type, sub_poly_id], unique: true`
 
+### conversations
+| Column Name | Data Type | Details               | Description                       |
+|-------------|-----------|-----------------------|-----------------------------------|
+| id          | integer   | not null, primary key | id of conversation                |
+| created_at  | datetime  | not null              | Automatically generated timestamp |
+| updated_at  | datetime  | not null              | Automatically generated timestamp |
+
 ### messages
 | Column name  | Data Type | Details                        | Description                             |
 |--------------|-----------|--------------------------------|-----------------------------------------|
 | id           | integer   | not null, primary key          | id of message                           |
 | creator_id   | integer   | not null, indexed, foreign key | id of creator of the message            |
 | message_body | text      | not null                       | body of message                         |
-| message_poly | references| polymorphic                    | channels and coversation will ref       |
+| message_poly | references| polymorphic                    | may ref channels and coversations        |
 | created_at   | datetime  | not null                       | Automatically generated timestamp       |
 | updated_at   | datetime  | not null                       | Automatically generated timestamp       |
 
