@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `username, unique: true`
 * index on `session_token, unique: true`
-* avatar - ActiveStorage
+* avatar - `AWS`
 
 ### servers
 | Column name | Data Type | Details                        | Description                       |
@@ -28,7 +28,8 @@
 * index on `name, unique: true`
 * index on `host_id`
 * `host_id` references `user_id`
-* server image - ActiveStorage
+* `has many :subscriptions, as: :sub_poly`
+* server image - `AWS`
 
 ### channels
 | Column name | Data Type | Details                         | Description                                           |
@@ -42,6 +43,9 @@
 
 * index on `server_id`
 * `server_id` references `server`
+* `has many :subscriptions, as: :sub_poly`
+* `has many :messages, as: :message_poly`
+* `has many :pins, as: :pin_poly`
 
 ### friends
 | Column Name | Data Type | Details                        | Description                       |
@@ -66,7 +70,8 @@
 
 * `server_id` references `servers`
 * `user_id` references `users`
-* index on `server_id, user_id`
+* index on `server_id, user_id`\
+* `belongs_to :sub_poly, polymorphic: true`
 * index on  `[sub_poly_type, sub_poly_id], unique: true`
 
 ### conversations
@@ -76,16 +81,35 @@
 | created_at  | datetime  | not null              | Automatically generated timestamp |
 | updated_at  | datetime  | not null              | Automatically generated timestamp |
 
+* `has many :subscriptions, as: :sub_poly`
+* `has many :messages, as: :message_poly`
+* `has many :pins, as: :pin_poly`
+
 ### messages
 | Column name  | Data Type | Details                        | Description                             |
 |--------------|-----------|--------------------------------|-----------------------------------------|
 | id           | integer   | not null, primary key          | id of message                           |
-| creator_id   | integer   | not null, indexed, foreign key | id of creator of the message            |
+| creator_id   | integer   | not null, indexed, foreign key | id of the creator of the message        |
 | message_body | text      | not null                       | body of message                         |
-| message_poly | references| polymorphic                    | may ref channels and coversations        |
+| message_poly | references| polymorphic                    | may ref channels or conversations       |
 | created_at   | datetime  | not null                       | Automatically generated timestamp       |
 | updated_at   | datetime  | not null                       | Automatically generated timestamp       |
 
 * `creator_id` references `users`
 * index on `creator_id`
+* `belongs_to :message_poly, polymorphic: true`
 * index on `[message_poly_type, message_poly_id], unique: true`
+
+### pins
+| Column name  | Data Type | Details                        | Description                             |
+|--------------|-----------|--------------------------------|-----------------------------------------|
+| id           | integer   | not null, primary key          | id of pin                               |
+| message_id   | integer   | not null, indexed, foreign key | id of the message that has been pinned  |
+| pin_poly     | references| polymorphic                    | may ref channels or conversations       |
+| created_at   | datetime  | not null                       | Automatically generated timestamp       |
+| updated_at   | datetime  | not null                       | Automatically generated timestamp       |
+
+* `message_id` references messages
+* index on `message_id`
+* `belongs_to :pin_poly, polymorphic: true`
+* index on `[pin_poly_type, pin_poly_id], unique: true`
