@@ -56,11 +56,18 @@
 * index on `user_id, friend_id`
 
 ### subscriptions
-
+| Column name | Data Type  | Details                        | Description                                                          |
+|-------------|------------|--------------------------------|----------------------------------------------------------------------|
+| id          | integer    | not null, primary key          | id of subscription, can reference servers or conversations           |
+| user_id     | integer    | not null, indexed, foreign key | id of user                                                           |
+| subable     | references | polymorphic                    | Both servers and conversations will reference this table by sub_type |
+| created_at  | datetime   | not null                       | Automatically generated timestamp                                    |
+| updated_at  | datetime   | not null                       | Automatically generated timestamp                                    |
 
 * `server_id` references `servers`
 * `user_id` references `users`
 * index on `server_id, user_id`
+* index on  `[subable_type, subable_id], unique: true`
 
 ### channel_messages
 | Column name  | Data Type | Details                        | Description                             |
