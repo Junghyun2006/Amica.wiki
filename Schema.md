@@ -59,6 +59,17 @@
 * `user_id, friend_id` references `users`
 * index on `user_id, friend_id`
 
+### conversations
+| Column Name | Data Type | Details               | Description                       |
+|-------------|-----------|-----------------------|-----------------------------------|
+| id          | integer   | not null, primary key | id of conversation                |
+| created_at  | datetime  | not null              | Automatically generated timestamp |
+| updated_at  | datetime  | not null              | Automatically generated timestamp |
+
+* `has many :subscriptions, as: :sub_poly`
+* `has many :messages, as: :message_poly`
+* `has many :pins, as: :pin_poly`
+
 ### subscriptions
 | Column name | Data Type  | Details                        | Description                                                          |
 |-------------|------------|--------------------------------|----------------------------------------------------------------------|
@@ -73,17 +84,6 @@
 * index on `server_id, user_id`\
 * `belongs_to :sub_poly, polymorphic: true`
 * index on  `[sub_poly_type, sub_poly_id], unique: true`
-
-### conversations
-| Column Name | Data Type | Details               | Description                       |
-|-------------|-----------|-----------------------|-----------------------------------|
-| id          | integer   | not null, primary key | id of conversation                |
-| created_at  | datetime  | not null              | Automatically generated timestamp |
-| updated_at  | datetime  | not null              | Automatically generated timestamp |
-
-* `has many :subscriptions, as: :sub_poly`
-* `has many :messages, as: :message_poly`
-* `has many :pins, as: :pin_poly`
 
 ### messages
 | Column name  | Data Type | Details                        | Description                             |
