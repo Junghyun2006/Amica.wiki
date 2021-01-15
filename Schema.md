@@ -67,7 +67,7 @@
 | created_at  | datetime  | not null              | Automatically generated timestamp |
 | updated_at  | datetime  | not null              | Automatically generated timestamp |
 
-* naming convention
+* `name` naming convention
   * Direct messages - receivers username/
   * Group messages - usernames of users separated by comma (sorted alphabetically)
 * `has many :subscriptions, as: :sub_poly`
