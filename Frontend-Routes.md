@@ -7,11 +7,12 @@
 * `/@me`
   * `ServerList`
   * `SearchBar`
-  * `DirectMessageList`
+  * `ConversationList`
   * `FriendList`
 
 * `/servers/:server_id`
   * `SubscriptionList`
+  * `ChannelList`
 
 * `/servers/new`
   * `ServersForm`
@@ -22,16 +23,14 @@
 * `/servers/discovery`
   * `ServerIndexItem`
 
-* `/servers/:server_id/:channel_id`
+* `/servers/:server_id/channels/:channel_id`
   * `ChannelContainer`
-
-* `/servers/:server_id/:channel_id/:channel_message_id`
   * `ChannelMessageContainer`
-    * `ChannelMessageForm`
+  * `ChannelMessageForm`
 
-* `/@me/direct_message:id`
-  * `DirectMessageContainer`
-    * `DirectMessageForm`
+* `/@me/:conversationId`
+  * `ConverstaionContainer`
+    * `MessageForm`
 
 
 
