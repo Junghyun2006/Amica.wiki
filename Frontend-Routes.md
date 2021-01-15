@@ -21,7 +21,7 @@
   * `SettingsContainer`
 
 * `/servers/discovery`
-  * `ServerIndexItem`
+  * `ServerList`
 
 * `/servers/:server_id/channels/:channel_id`
   * `ChannelContainer`
