@@ -60,14 +60,14 @@
 |-------------|------------|--------------------------------|----------------------------------------------------------------------|
 | id          | integer    | not null, primary key          | id of subscription, can reference servers or conversations           |
 | user_id     | integer    | not null, indexed, foreign key | id of user                                                           |
-| subable     | references | polymorphic                    | servers and conversations will reference this table by subable_type  |
+| sub_poly    | references | polymorphic                    | servers and conversations will reference this table by sub_poly_type |
 | created_at  | datetime   | not null                       | Automatically generated timestamp                                    |
 | updated_at  | datetime   | not null                       | Automatically generated timestamp                                    |
 
 * `server_id` references `servers`
 * `user_id` references `users`
 * index on `server_id, user_id`
-* index on  `[subable_type, subable_id], unique: true`
+* index on  `[sub_poly_type, sub_poly_id], unique: true`
 
 ### messages
 | Column name  | Data Type | Details                        | Description                             |
@@ -75,11 +75,10 @@
 | id           | integer   | not null, primary key          | id of message                           |
 | creator_id   | integer   | not null, indexed, foreign key | id of creator of the message            |
 | message_body | text      | not null                       | body of message                         |
-| messageable  | references| not null, indexed, foreign key | id of creator of the message            |
+| message_poly | references| polymorphic                    | channels and coversation will ref       |
 | created_at   | datetime  | not null                       | Automatically generated timestamp       |
 | updated_at   | datetime  | not null                       | Automatically generated timestamp       |
 
 * `creator_id` references `users`
-* `channel_id` references `channels`
-* index on `creator_id, channel_id`
-
+* index on `creator_id`
+* index on `[message_poly_type, message_poly_id], unique: true`
