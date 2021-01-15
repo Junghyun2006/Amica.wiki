@@ -63,12 +63,17 @@
 | Column Name | Data Type | Details               | Description                       |
 |-------------|-----------|-----------------------|-----------------------------------|
 | id          | integer   | not null, primary key | id of conversation                |
+| name        | string    | not null              | names of direct or group message  |
 | created_at  | datetime  | not null              | Automatically generated timestamp |
 | updated_at  | datetime  | not null              | Automatically generated timestamp |
 
+* naming convention
+  * Direct messages - receivers username/
+  * Group messages - usernames of users separated by comma (sorted alphabetically)
 * `has many :subscriptions, as: :sub_poly`
 * `has many :messages, as: :message_poly`
 * `has many :pins, as: :pin_poly`
+
 
 ### subscriptions
 | Column name | Data Type  | Details                        | Description                                                          |
