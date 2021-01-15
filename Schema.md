@@ -60,7 +60,7 @@
 |-------------|------------|--------------------------------|----------------------------------------------------------------------|
 | id          | integer    | not null, primary key          | id of subscription, can reference servers or conversations           |
 | user_id     | integer    | not null, indexed, foreign key | id of user                                                           |
-| subable     | references | polymorphic                    | Both servers and conversations will reference this table by sub_type |
+| subable     | references | polymorphic                    | servers and conversations will reference this table by subable_type  |
 | created_at  | datetime   | not null                       | Automatically generated timestamp                                    |
 | updated_at  | datetime   | not null                       | Automatically generated timestamp                                    |
 
