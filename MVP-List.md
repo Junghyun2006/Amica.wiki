@@ -10,8 +10,9 @@
 * Users can create Servers
 * Users can set an image for their server 
 * Server images will be stored in AWS server
-* Displays subscribed servers
-* Users can add other users to their server
+* Users can view all subscribed servers 
+  * All channels and subscribed users within a server are displayed
+* Hosts of server can add other users to their server
 * Users can explore public servers (redirect to https://disboard.org/servers or create public server index page)
 * **Bonus1**: Users can group and rearrange servers into subgroups
 * **Bonus2**: Users can search past messages within the server
