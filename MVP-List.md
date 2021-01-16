@@ -36,6 +36,7 @@
 ### 6. Direct Messaging via private servers (1/28/2021, 2 days)'
 * Users can add/delete friends
 * Users can start conversations with other users
+* Users can pin and unpin messages to channels
 * Messages are stored and saved within conversations and can be searched
 * **Bonus**: users can search previous messages within the conversation
 ### 7. Production README (01/29/2021)
