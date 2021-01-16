@@ -10,7 +10,7 @@
 * Users can create Servers
 * Users can set an image for their server 
 * Server images will be stored in AWS server
-* Displays servers Users are part of
+* Displays subscribed servers
 * Users can add other users to their server
 * Users can explore public servers (redirect to https://disboard.org/servers or create public server index page)
 * **Bonus1**: Users can group and rearrange servers into subgroups
@@ -33,9 +33,9 @@
 
 ### 6. Direct Messaging via private servers (1/28/2021, 2 days)'
 * Users can add/delete friends
-* Users can start conversations with other users
+* Users can start private or group conversations with other users
+* Messages are sent to all users that are part of the group conversation
 * Users can pin and unpin messages to channels
-* Messages can be searched within the conversation
 * **Bonus**: users can search previous messages within the conversation
 ### 7. Production README (01/29/2021)
 
