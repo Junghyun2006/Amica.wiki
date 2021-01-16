@@ -23,7 +23,7 @@
 * `/@me`
   * `ConversationContainer`
     * `ConversationSearchComponent` - (modal)
-    * `LinksComponent` (When putting a container in another container - consider the flow of information, ServerContainer > LinkContainer)
+    * `LinksComponent` (When nesting a container - consider the flow of information)
     * `ConversationIndex`
       * `ConverstaionIndexItem`
   * `FriendsContainer`
