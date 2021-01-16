@@ -25,7 +25,7 @@
     * `ConversationSearchComponent` - (modal)
     * `LinksComponent` (When nesting a container - consider the flow of information)
     * `ConversationIndex`
-      * `ConverstaionIndexItem`
+      * `ConversationIndexItem`
   * `FriendsContainer`
     * `FriendsNav` - (Does not re-route to a new URL)
       * `FriendsNavIndexItem`   
@@ -62,8 +62,8 @@
          * `SubscriptionIndexItem`
 
 * `/@me/:conversationId`
-  * `ConverstaionContainer`
-    * `ConverstaionMessageContainer`
+  * `ConversationContainer`
+    * `ConversationMessageContainer`
     * `MessageForm`
 
 * `/discovery`
