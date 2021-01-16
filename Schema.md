@@ -88,7 +88,8 @@
 * `user_id` references `users`
 * index on `server_id, user_id`
 * `belongs_to :sub_poly, polymorphic: true`
-* index on `[sub_poly_type, sub_poly_id], unique: true`
+  * automatically generates `sub_poly_type, sub_poly_id`
+* automatically generated index on `[sub_poly_type, sub_poly_id], unique: true`
 
 ### messages
 | Column name  | Data Type | Details                        | Description                             |
@@ -103,7 +104,8 @@
 * `sender_id` references `users`
 * index on `sender_id`
 * `belongs_to :message_poly, polymorphic: true`
-* index on `[message_poly_type, message_poly_id], unique: true`
+  * automatically generates `message_poly_type, message_poly_id`
+* automatically generated index on `[message_poly_type, message_poly_id], unique: true`
 
 ### pins
 | Column name  | Data Type | Details                        | Description                             |
@@ -117,4 +119,5 @@
 * `message_id` references messages
 * index on `message_id`
 * `belongs_to :pin_poly, polymorphic: true`
-* index on `[pin_poly_type, pin_poly_id], unique: true`
+  * automatically generates `pin_poly_type, pin_poly_id`
+* automatically generated index on `[pin_poly_type, pin_poly_id], unique: true`
