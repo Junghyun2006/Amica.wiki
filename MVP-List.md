@@ -18,11 +18,10 @@
 * **Bonus2**: Users can search past messages within the server
 
 ### 4. Channels within servers (1/24/2021, 2 days)
-* Hosts of server can create a channels 
-* Hosts of server can create collapsible channel categories
-* Hosts of server can delete/rename the server
-
-* **Bonus**: Hosts can create Voice Channels 
+* Host of server can create channels 
+  * channel type can be either text or voice
+* Host of server can create collapsible channel categories
+* Host of server can delete/rename channels
 
 ### 5. Live Chat (1/26/2021, 2 days)
 * WebSocket will be utilized for the live chat
@@ -33,7 +32,6 @@
   * clicking on a pinned message will jump to the pinned message within the live chat
 * Users can load previous messages by scrolling
 * Messages will have a timestamp for when it is created or updated
-
 * **Bonus**: Users can reply to a message by hovering over a message and clicking reply
 
 ### 6. Direct Messaging via private servers (1/28/2021, 2 days)'
@@ -42,7 +40,6 @@
   * clicking a user in the friend list will open a previous conversation or create a new conversation if it doesn’t already exist
   * clicking a user in a subscriber list will open a direct message form, and when the message is submitted, a new conversation will be created if it doesn’t already exist
 * Users can pin and unpin messages to conversation
-
 * **Bonus**: users can search previous messages within the conversation
 ### 7. Production README (01/29/2021)
 
