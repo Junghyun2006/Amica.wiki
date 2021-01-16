@@ -25,12 +25,12 @@
 * **Bonus**: Hosts can create Voice Channels 
 
 ### 5. Live Chat (1/26/2021, 2 days)
+* WebSocket will be utilized for the live chat
 * Each channel and conversation will display a live chat
 * Users can send messages to all subscribed users within a channel or conversation
 * An option to edit/delete/pin a message will be displayed when message is hovered
   * pinned messages can be accessed through the pin button
   * clicking on a pinned message will jump to the pinned message within the live chat
-* WebSocket will be utilized for the live chat
 * Users can load previous messages by scrolling
 * Messages will have a timestamp for when it is created or updated
 
