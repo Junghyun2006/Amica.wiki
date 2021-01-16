@@ -25,43 +25,44 @@
             1: {
                 id: 1,
                 name: 'Goon Squad',
-                host_id: 2,
-                server_image: null (ActiveStorage)
+                hostId: 2,
+                serverImage: null (ActiveStorage),
+                channelId: [1,2,3]
             },
             2: {
                 id: 2,
                 name: 'CodeSupport',
-                host_id: 3,
-                server_image: null (ActiveStorage)
+                hostId: 3,
+                serverImage: null (ActiveStorage)
             }
         },
         channels: {
             1: {
                 id: 1,
                 name: 'daily-chat',
-                server_id: 3
+                serverId: 3
             },
             2: {
                 id: 2,
                 name: 'vacation-planning',
-                server_id: 4
+                serverId: 4
             },
             3: {
                 id: 3,
                 name: 'trading',
-                server_id: 5
+                serverId: 5
             }
         },
         friends: {
             1: {
                 id: 1,
-                user_id: 1,
-                friend_id: 2        
+                userId: 1,
+                friendId: 2        
             },
             2: {
                 id: 2,
-                user_id: 2,
-                friend_id: 3
+                userId: 2,
+                friendId: 3
             }
         },
         conversations: {
@@ -81,15 +82,15 @@
         messages: {
             1: {
                 id: 1,
-                message_body: 'Hey whats up!'.,
-                created_at: 2020/01/12 06:42:15,
-                updated_at: 2020/01/12 08:45:15
+                messageBody: 'Hey whats up!'.,
+                createdAt: 2020/01/12 06:42:15,
+                updatedAt: 2020/01/12 08:45:15
             },
             2: {
                 id: 2,
-                message_body: 'Im good hbu?',
-                created_at: 2020/01/13 03:45:15,
-                updated_at: 2020/01/13 09:45:15
+                messageBody: 'Im good hbu?',
+                createdAt: 2020/01/13 03:45:15,
+                updatedAt: 2020/01/13 09:45:15
             }
         },   
     },
