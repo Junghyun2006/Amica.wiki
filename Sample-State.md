@@ -98,24 +98,12 @@
         modal: true/false
     },
     errors: {
-        createAccount: [
-            "username or password cannot be blank."
-        ],
-        createAccount_invalid_email: [
-            "Not a valid email."
-        ],
-        createAccount_invalid_password: [
-            "Password is too short, must be atleast 6 characters."
-        ],
-        login: [
-            "Incorret username or password."
-        ],
-        server: [
-            "Server cannot be blank."
-        ],
-        server_invalid_servername: [
-            "This server does not exist, please try again."
-        ]
+        createAccount: ["username or password cannot be blank."],
+        createAccount_invalid_email: ["Not a valid email."],
+        createAccount_invalid_password: ["Password is too short, must be atleast 6 characters."],
+        login: ["Incorret username or password."],
+        server: ["Server cannot be blank."],
+        server_invalid_servername: ["This server does not exist, please try again."]
     },
     session: {currentUserId: 1}
 }
