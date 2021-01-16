@@ -22,6 +22,7 @@
   * channel type can be either text or voice
 * Hosts can create collapsible channel categories
 * Hosts can delete/rename channels
+* Hosts can pin messages to the channel
 
 ### 5. Live Chat (1/26/2021, 2 days)
 * WebSocket will be utilized for the live chat
