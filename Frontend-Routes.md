@@ -34,7 +34,7 @@
         * `AddUserContainer`
           * `AddUserForm` (modal)
 
-* `/@me/:conversation_id
+* `/@me/:conversation_id`
   * `MessageContainer`
      * `MessageIndex`
        * `MessageIndexItem`
