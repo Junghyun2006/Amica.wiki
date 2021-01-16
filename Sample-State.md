@@ -27,7 +27,6 @@
                 name: 'Goon Squad',
                 hostId: 2,
                 serverImage: null (ActiveStorage),
-                channelId: [1,2,3]
             },
             2: {
                 id: 2,
