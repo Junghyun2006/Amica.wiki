@@ -7,7 +7,7 @@
 * Users will be prompted with an error message when login or signup fails
 
 ### 3. Servers (1/22/2021, 2 days)
-* Users can create/delete Servers
+* Users can create/delete servers
 * Users can set an image for their server 
 * Server images will be stored in AWS server
 * All subscribed servers are displayed on the left of every page
