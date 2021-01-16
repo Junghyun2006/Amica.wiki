@@ -3,7 +3,7 @@
 * Users can create a new account
 * Users can log in and out of their account
 * Users can log in as a guest with a demo account
-* Users cannot enter servers unless logged in
+* Users have limited functionalities when not logged in
 * Users will be prompted with an error message when login or signup fails
 
 ### 3. Servers (1/22/2021, 2 days)
