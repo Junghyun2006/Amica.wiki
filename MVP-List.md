@@ -40,7 +40,7 @@
 * Users can start private or group conversations with other users
   * clicking a user in the friend list will open a previous conversation or create a new conversation if it doesn’t already exist
   * clicking a user in a subscriber list will display a pop-up with profile information/direct message form        
-  * when the message is sent, a new conversation will be created if it doesn’t already exist
+  * when the direct message is sent, a new conversation will be created if it doesn’t already exist
 * Users can pin and unpin messages to conversation
 * **Bonus**: users can search previous messages within the conversation
 ### 7. Production README (01/29/2021)
