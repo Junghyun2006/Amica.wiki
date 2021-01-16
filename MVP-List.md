@@ -27,9 +27,11 @@
 
 ### 5. Live Chat (1/26/2021, 2 days)
 * Users can send messages in a channel
+* Users can edit/delete messages
 * Messages are sent to all users that are part of the channel
 * Messages are stored and saved within each channel and can be searched
 * WebSocket will be utilized for the live chat
+* **Bonus**: Users can reply directly to a message
 
 ### 6. Direct Messaging via private servers (1/28/2021, 2 days)'
 * Users can add/delete friends
