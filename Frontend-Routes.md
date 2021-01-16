@@ -41,25 +41,25 @@
      * `MessageForm`
 
  * `/servers/:server_id/channels/:channel_id`
-  * `ChannelContainer`
-    * `ServerSettingsComponent` 
-      * `DropdownComponent`
-        * `EditServerForm`(modal)
-        * `CreateChannelForm`(modal)
-        * `CreateCategoryForm`(modal)
-        * `AddUserContainer`
-          * `AddUserForm`(modal)
-    * `ChannelIndex`
-      * `ChannelIndexItem`
-        * `CreateChannelForm`(modal)
-        * `EditChannelForm`(modal)
-    * `MessageContainer`
-      * `MessageIndex`
-        * `MessageIndexItem`
-      * `MessageForm`
-    * `SubscriptionContainer`
-      * `SubscriptionIndex`
-        * `SubscriptionIndexItem`
+   * `ChannelContainer`
+     * `ServerSettingsComponent` 
+       * `DropdownComponent`
+         * `EditServerForm`(modal)
+         * `CreateChannelForm`(modal)
+         * `CreateCategoryForm`(modal)
+         * `AddUserContainer`
+           * `AddUserForm`(modal)
+     * `ChannelIndex`
+       * `ChannelIndexItem`
+         * `CreateChannelForm`(modal)
+         * `EditChannelForm`(modal)
+     * `MessageContainer`
+       * `MessageIndex`
+         * `MessageIndexItem`
+       * `MessageForm`
+     * `SubscriptionContainer`
+       * `SubscriptionIndex`
+         * `SubscriptionIndexItem`
 
 * `/@me/:conversationId`
   * `ConverstaionContainer`
