@@ -10,7 +10,7 @@
 * Users can create Servers
 * Users can set an image for their server 
 * Server images will be stored in AWS server
-* All subscribed servers are displayed on every page on the left.
+* All subscribed servers are displayed on every page on the left
   * All channels and subscribed users within a server are displayed
 * Hosts of server can add other users to their server
 * Users can explore public servers (redirect to https://disboard.org/servers or create public server index page)
