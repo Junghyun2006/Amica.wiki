@@ -21,8 +21,7 @@
 * Hosts of server can create a channels 
 * Hosts of server can create channel categories
 * Hosts of server can delete/rename the server
-* Hosts can pin and unpin messages to channels
-* Modals will be used for pins and user profile information
+
 * **Bonus**: Hosts can create Voice Channels 
 
 ### 5. Live Chat (1/26/2021, 2 days)
