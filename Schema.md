@@ -27,7 +27,7 @@
 
 * index on `name, unique: true`
 * index on `host_id`
-* `host_id` references `user_id`
+* `host_id` references `users`
 * `has many :subscriptions, as: :sub_poly`
 * server image - `AWS`
 
