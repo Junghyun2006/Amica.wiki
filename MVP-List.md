@@ -12,16 +12,16 @@
 * Server images will be stored in AWS server
 * All subscribed servers are displayed on the left of every page
   * All channels and subscribed users are displayed within a server
-* Server Admin can add/remove other users
+* Hosts can add/remove other users
 * Users can explore public servers (redirect to https://disboard.org/servers or create public server index page)
 * **Bonus1**: Users can group and rearrange servers into subgroups
 * **Bonus2**: Users can search past messages within the server
 
 ### 4. Channels within servers (1/24/2021, 2 days)
-* Host of server can create channels 
+* Hosts can create channels 
   * channel type can be either text or voice
-* Host of server can create collapsible channel categories
-* Host of server can delete/rename channels
+* Hosts can create collapsible channel categories
+* Hosts can delete/rename channels
 
 ### 5. Live Chat (1/26/2021, 2 days)
 * WebSocket will be utilized for the live chat
