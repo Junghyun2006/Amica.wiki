@@ -86,22 +86,22 @@
 
 * `server_id` references `servers`
 * `user_id` references `users`
-* index on `server_id, user_id`\
+* index on `server_id, user_id`
 * `belongs_to :sub_poly, polymorphic: true`
-* index on  `[sub_poly_type, sub_poly_id], unique: true`
+* index on `[sub_poly_type, sub_poly_id], unique: true`
 
 ### messages
 | Column name  | Data Type | Details                        | Description                             |
 |--------------|-----------|--------------------------------|-----------------------------------------|
 | id           | integer   | not null, primary key          | id of message                           |
-| creator_id   | integer   | not null, indexed, foreign key | id of the creator of the message        |
+| sender_id    | integer   | not null, indexed, foreign key | id of the sender                        |
 | message_body | text      | not null                       | body of message                         |
 | message_poly | references| polymorphic                    | may ref channels or conversations       |
 | created_at   | datetime  | not null                       | Automatically generated timestamp       |
 | updated_at   | datetime  | not null                       | Automatically generated timestamp       |
 
-* `creator_id` references `users`
-* index on `creator_id`
+* `sender_id` references `users`
+* index on `sender_id`
 * `belongs_to :message_poly, polymorphic: true`
 * index on `[message_poly_type, message_poly_id], unique: true`
 
