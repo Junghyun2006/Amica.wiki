@@ -1,4 +1,4 @@
-### App will be displayed on every route
+### Root
 
 * Root
   * App
