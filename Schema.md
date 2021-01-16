@@ -76,7 +76,7 @@
 
 
 ### subscriptions
-| Column name | Data Type  | Details                        | Description                                                          |
+| Column Name | Data Type  | Details                        | Description                                                          |
 |-------------|------------|--------------------------------|----------------------------------------------------------------------|
 | id          | integer    | not null, primary key          | id of subscription, can reference servers or conversations           |
 | user_id     | integer    | not null, indexed, foreign key | id of user                                                           |
