@@ -63,8 +63,11 @@
 
 * `/@me/:conversationId`
   * `ConversationContainer`
-    * `ConversationMessageContainer`
-    * `MessageForm`
+    * `ConversationIndex`
+      * `ConversationIndexItem`
+    * `MessageIndex`
+      * `MessageIndexItem`
+        * `MessageForm`
 
 * `/discovery`
   * redirect to https://disboard.org/servers
