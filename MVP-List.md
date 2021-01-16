@@ -12,14 +12,14 @@
 * Server images will be stored in AWS server
 * All subscribed servers are displayed on every page on the left
   * All channels and subscribed users are displayed within a server
-* Hosts of server can add other users to their server
+* Hosts of server can add/remove other users to their server
 * Users can explore public servers (redirect to https://disboard.org/servers or create public server index page)
 * **Bonus1**: Users can group and rearrange servers into subgroups
 * **Bonus2**: Users can search past messages within the server
 
 ### 4. Channels within servers (1/24/2021, 2 days)
 * Hosts of server can create a channels 
-* Hosts of server can create channel categories
+* Hosts of server can create collapsible channel categories
 * Hosts of server can delete/rename the server
 
 * **Bonus**: Hosts can create Voice Channels 
@@ -39,7 +39,7 @@
 ### 6. Direct Messaging via private servers (1/28/2021, 2 days)'
 * Users can add/delete friends
 * Users can start private or group conversations with other users
-  * clicking a user in the friend list will open a previous conversation or create a new conversation if it does not exist
+  * clicking a user in the friend list will open a previous conversation or create a new conversation if it doesn’t already exist
   * clicking a user in a subscriber list will open a direct message form, and when the message is submitted, a new conversation will be created if it doesn’t already exist
 * Users can pin and unpin messages to conversation
 
