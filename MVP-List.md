@@ -7,7 +7,7 @@
 * Users will be prompted with an error message when login or signup fails
 
 ### 3. Servers (1/22/2021, 2 days)
-* Users can create and join public/private Servers
+* Users can create Servers
 * Users can set an image for their server 
 * Server images will be stored in AWS server
 * Displays servers Users are part of
@@ -17,8 +17,8 @@
 * **Bonus2**: Users can search past messages within the server
 
 ### 4. Channels within servers (1/24/2021, 2 days)
+* Hosts of server can create a channels 
 * Hosts of server can create channel category
-* Hosts can create a channel under their desired category
 * Hosts of server can delete/rename the server
 * Hosts can pin and unpin messages to channels
 * Modals will be used for pins and user profile information
@@ -28,7 +28,6 @@
 * Users can send messages in a channel
 * Users can edit/delete messages
 * Messages are sent to all users that are part of the channel
-* Messages are stored and saved within each channel and can be searched
 * WebSocket will be utilized for the live chat
 * **Bonus**: Users can reply directly to a message
 
@@ -36,7 +35,7 @@
 * Users can add/delete friends
 * Users can start conversations with other users
 * Users can pin and unpin messages to channels
-* Messages are stored and saved within conversations and can be searched
+* Messages can be searched within the conversation
 * **Bonus**: users can search previous messages within the conversation
 ### 7. Production README (01/29/2021)
 
