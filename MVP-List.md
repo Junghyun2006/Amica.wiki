@@ -12,7 +12,7 @@
 * Server images will be stored in AWS server
 * All subscribed servers are displayed on the left of every page
   * All channels and subscribed users are displayed within a server
-* Hosts of server can add/remove other users to their server
+* Server Admin can add/remove other users
 * Users can explore public servers (redirect to https://disboard.org/servers or create public server index page)
 * **Bonus1**: Users can group and rearrange servers into subgroups
 * **Bonus2**: Users can search past messages within the server
