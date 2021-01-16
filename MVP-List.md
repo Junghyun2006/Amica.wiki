@@ -35,6 +35,8 @@
 ### 6. Direct Messaging via private servers (1/28/2021, 2 days)'
 * Users can add/delete friends
 * Users can start private or group conversations with other users
+  * clicking a user in the friend list will create a conversation
+  * clicking a user in a subscriber list will open a direct message form, and when the message is submitted, a new conversation will be created.
 * Messages are sent to all users that are part of the group conversation
 * Users can pin and unpin messages to channels
 * **Bonus**: users can search previous messages within the conversation
