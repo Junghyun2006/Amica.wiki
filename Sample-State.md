@@ -1,6 +1,6 @@
 ```js
 {
-    entities: {
+     entities: {
         users: {
             1: {
                 id: 1,
@@ -21,67 +21,101 @@
                 avatar: null (ActiveStorage)
             }
         },
-        friends: {
-            1: {not sure what do here for relational data}
-        },
         servers: {
             1: {
                 id: 1,
                 name: 'Goon Squad',
+                host_id: 2,
                 server_image: null (ActiveStorage)
             },
             2: {
                 id: 2,
                 name: 'CodeSupport',
+                host_id: 3,
                 server_image: null (ActiveStorage)
             }
         },
         channels: {
             1: {
                 id: 1,
-                name: 'daily-chat'
+                name: 'daily-chat',
+                server_id: 3
             },
             2: {
                 id: 2,
-                name: 'vacation-planning'
+                name: 'vacation-planning',
+                server_id: 4
             },
             3: {
-                id: ,
-                name: 'trading'
+                id: 3,
+                name: 'trading',
+                server_id: 5
             }
         },
-        channel_messages: {
+        friends: {
             1: {
                 id: 1,
-                message_body: 'Hey whats up!'
+                user_id: 1,
+                friend_id: 2        
             },
             2: {
                 id: 2,
-                message_body: 'Im good hbu?'
+                user_id: 2,
+                friend_id: 3
             }
         },
-        direct_messages: {
+        conversations: {
             1: {
                 id: 1,
-                message_body: 'Yo what time are you free to chill?'
+                name: 'crystics'
             },
             2: {
                 id: 2,
-                message_body: 'After dinner around six'
+                name: 'crystics, bob, imollah'
+            },
+            3: {
+                id: 3,
+                name: 'bob'
             }
         },
+        messages: {
+            1: {
+                id: 1,
+                message_body: 'Hey whats up!'.,
+                created_at: 2020/01/12 06:42:15,
+                updated_at: 2020/01/12 08:45:15
+            },
+            2: {
+                id: 2,
+                message_body: 'Im good hbu?',
+                created_at: 2020/01/13 03:45:15,
+                updated_at: 2020/01/13 09:45:15
+            }
+        },   
     },
     ui: {
         loading: true/false,
         modal: true/false
     },
     errors: {
-        createAccount: ["username or password cannot be blank."],
-        createAccount_invalid_email: ["Not a valid email."],
-        createAccount_invalid_password: ["Password is too short, must be atleast 6 characters."],
-        login: ["Incorret username or password."],
-        server: ["Server cannot be blank."],
-        server_invalid_servername: ["This server does not exist, please try again."]
+        createAccount: [
+            "username or password cannot be blank."
+        ],
+        createAccount_invalid_email: [
+            "Not a valid email."
+        ],
+        createAccount_invalid_password: [
+            "Password is too short, must be atleast 6 characters."
+        ],
+        login: [
+            "Incorret username or password."
+        ],
+        server: [
+            "Server cannot be blank."
+        ],
+        server_invalid_servername: [
+            "This server does not exist, please try again."
+        ]
     },
-    session: {id: 1}
+    session: {currentUserId: 1}
 }
