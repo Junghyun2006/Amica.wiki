@@ -75,16 +75,17 @@
 
 
 ### subscriptions
-| Column Name | Data Type  | Details                        | Description                                                          |
-|-------------|------------|--------------------------------|----------------------------------------------------------------------|
-| id          | integer    | not null, primary key          | id of subscription, can reference servers or conversations           |
-| user_id     | integer    | not null, indexed, foreign key | id of user                                                           |
-| sub_poly    | references | polymorphic                    | servers and conversations will reference this table by sub_poly_type |
-| created_at  | datetime   | not null                       | Automatically generated timestamp                                    |
-| updated_at  | datetime   | not null                       | Automatically generated timestamp                                    |
+| Column Name     | Data Type  | Details                        | Description                                                          |
+|-----------------|------------|--------------------------------|----------------------------------------------------------------------|
+| id              | integer    | not null, primary key          | id of subscription, can reference servers or conversations           |
+| user_id         | integer    | not null, indexed, foreign key | id of user                                                           |
+| subscribeable   | references | polymorphic                    | servers and conversations will reference this table by sub_poly_type |
+| created_at      | datetime   | not null                       | Automatically generated timestamp                                    |
+| updated_at      | datetime   | not null                       | Automatically generated timestamp                                    |
 
 * `server_id` references `servers`
 * `user_id` references `users`
+* `subscribeable` references `servers` or `conversations`
 * index on `server_id, user_id`
 * `belongs_to :sub_poly, polymorphic: true`
   * automatically generates `sub_poly_type, sub_poly_id`
