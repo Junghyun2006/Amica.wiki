@@ -55,12 +55,10 @@
         friends: {
             1: {
                 id: 1,
-                userId: 1,
                 friendId: 2        
             },
             2: {
                 id: 2,
-                userId: 2,
                 friendId: 3
             }
         },
