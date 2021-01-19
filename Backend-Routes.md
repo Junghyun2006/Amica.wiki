@@ -1,47 +1,48 @@
 ### `users`
-- `GET /api/users` - returns the searched user information
-- `GET /api/users/:id` - returns the user's profile
-- `POST /api/users` - signs up user
+- `GET /api/users/:id` - returns the user's information
+- `POST /api/users` - sign up 
 
 ### `session`
-- `POST /api/session` - sign-in user
-- `DELETE /api/session` - sign-out user
+- `POST /api/session` - log in
+- `DELETE /api/session` - log out
 
 ### `servers`
-- `GET /api/servers` - returns the searched server information
+- `GET /api/servers/:id` - returns server
 - `POST /api/servers` - create a new server
 - `PATCH /api/servers/:id` - edit server information
 - `DELETE /api/servers/:id` - deletes server
 
 ### `channels`
-- `Get /api/channels` - returns a list of channels
-- `POST /api/channels` - create a new channel
+- `GET /api/channels/:id` - returns channel
+- `POST /api/channels` - creates a channel
 - `PATCH /api/channels/:id` - edit channel information
 - `DELETE /api/channels/:id` - delete channel
 
-### `channel_messages`
-- `GET /api/channel_messages` - returns a list of channel messages
-- `POST /api/channel_messages` - create a new channel_message
-- `PATCH /api/channel_messages/:id` - edit channel_message 
-- `DELETE /api/channel_messages/:id` - delete channel_message
+### `conversation`
+- `GET /api/conversation/:id` - returns conversation
+- `POST /api/converstaion` - creates a new conversation
+- `DELETE /api/conversation/:id` - deletes conversation
 
-### `direct_messages`
-- `GET /api/direct_messages` - return a list of direct messages
-- `POST /api/direct_messages` - create a new direct_message
-- `PATCH /api/direct_messages/:id` - edit direct_message 
-- `DELETE /api/direct_messages/:id` - delete direct_message
+### `messages`
+- `GET /api/messages` - returns messages for search
+- `GET /api/messages/:id` - returns messsage
+- `POST /api/messages` - creates a message
+- `PATCH /api/messages/:id` - edit message 
+- `DELETE /api/messages/:id` - delete message
 
 ### `friends`
+- `GET /api/friends/:id` - returns friends
 - `POST /api/friends` - add friend
 - `DELETE /api/friends/:id` - delete friend
 
 
 ### `subscriptions`
-- `POST /api/subscriptions` - subscribe to a server
-- `DELETE /api/subscriptions/:id` - unsubscribe to a server
+- `GET /api/subscriptions/:id` - returns subscriptions
+- `POST /api/subscriptions` - create subscription
+- `DELETE /api/subscriptions/:id` - delete subscription
 
-*How do I set up backend routing for relational data?
-1.    Return all channels for a specific server
-1.    Return all subscriptions for a specific server
-1.    Return all channel messages for a specific channel
-1.    Return all direct messages for a specific conversation between two users
+### `pins`
+- `GET /api/pins/:id` - returns pin
+- `POST /api/pins` - create pin
+- `DELETE /api/pins/:id` - delete pin
+
