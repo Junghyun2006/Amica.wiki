@@ -77,7 +77,7 @@
             },
             3: {
                 id: 3,
-                name: 'bob, helenz, dantheman'
+                name: 'bob, helenz, dantheman',
                 subscriptionIds: [3,5,7]
             }
         },
