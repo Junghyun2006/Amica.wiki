@@ -79,13 +79,19 @@
         messages: {
             1: {
                 id: 1,
-                messageBody: 'Hey whats up!'.,
+                messageBody: 'Hey whats up!',
+                senderId: 1,
+                messageableType: 'channel',
+                messageableId: 5,
                 createdAt: 2020/01/12 06:42:15,
                 updatedAt: 2020/01/12 08:45:15
             },
             2: {
                 id: 2,
                 messageBody: 'Im good hbu?',
+                senderId: 2,
+                messageableType: 'conversation',
+                messageableId: 5,
                 createdAt: 2020/01/13 03:45:15,
                 updatedAt: 2020/01/13 09:45:15
             }
