@@ -5,7 +5,6 @@
 | email           | string    | not null, unique, indexed | User's email                      |
 | username        | string    | not null, unique, indexed | User's username                   |
 | tag             | integer   | not null                  | User's unique tag                 |
-| date_of_birth   | datetime  | not null                  | User's Date of Birth              |
 | password_digest | string    | not null                  | User's encrypted password         |
 | session_token   | string    | not null, unique, indexed | User's unique session token       |
 | created_at      | datetime  | not null                  | Automatically generated timestamp |
