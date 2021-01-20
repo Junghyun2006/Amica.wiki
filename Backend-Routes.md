@@ -13,6 +13,7 @@
 - `DELETE /api/servers/:id` - deletes server
 
 ### `channels`
+- `GET /api/servers/:id/channels` - returns all channels that belong to a server
 - `GET /api/channels/:id` - returns channel
 - `POST /api/channels` - creates a channel
 - `PATCH /api/channels/:id` - edit channel information
@@ -24,6 +25,8 @@
 - `DELETE /api/conversation/:id` - deletes conversation
 
 ### `messages`
+- `GET /api/conversations/:conversation_id/messages` - returns all messages that belong to a conversation
+- `GET /api/channels/:channel_id/messages` - returns all messages that belong to a channel
 - `GET /api/messages` - returns messages for search
 - `GET /api/messages/:id` - returns messsage
 - `POST /api/messages` - creates a message
@@ -37,11 +40,15 @@
 
 
 ### `subscriptions`
+- `GET /api/conversations/:conversation_id/subscriptions` - returns all subscriptions that belong to a conversation
+- `GET /api/servers/:server_id/subscriptions` - returns all subscriptions that belong to a server
 - `GET /api/subscriptions/:id` - returns subscriptions
 - `POST /api/subscriptions` - create subscription
 - `DELETE /api/subscriptions/:id` - delete subscription
 
 ### `pins`
+- `GET /api/conversations/:conversation_id/pins` - returns all pins that belong to a conversation
+- `GET /api/channels/:channel_id/pins` - returns all pins that belong to a channel
 - `GET /api/pins/:id` - returns pin
 - `POST /api/pins` - create pin
 - `DELETE /api/pins/:id` - delete pin
