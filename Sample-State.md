@@ -26,12 +26,14 @@
                 id: 1,
                 name: 'Goon Squad',
                 hostId: 2,
+                subscriptionIds: [4,5,6],
                 serverImage: null (ActiveStorage),
             },
             2: {
                 id: 2,
                 name: 'CodeSupport',
                 hostId: 3,
+                subscriptionIds: [4,8,9],
                 serverImage: null (ActiveStorage)
             }
         },
@@ -65,15 +67,18 @@
         conversations: {
             1: {
                 id: 1,
-                name: 'crystics'
+                name: 'crystics',
+                subscriptionIds: [2,3]
             },
             2: {
                 id: 2,
-                name: 'crystics, bob, imollah'
+                name: 'crystics, bob, imollah',
+                subscriptionIds: [2,3,4]
             },
             3: {
                 id: 3,
-                name: 'bob'
+                name: 'bob, helenz, dantheman'
+                subscriptionIds: [3,5,7]
             }
         },
         messages: {
