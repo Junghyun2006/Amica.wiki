@@ -15,8 +15,8 @@
   * All channels and subscribed users are displayed within a server
 * Hosts can add/remove other users
 * Users can explore public servers (redirect to https://disboard.org/servers or create public server index page)
-* **Bonus1**: Users can group and rearrange servers into subgroups
-* **Bonus2**: Users can search past messages within the server
+* **Bonus 1**: Users can group and rearrange servers into subgroups
+* **Bonus 2**: Users can search past messages within the server
 
 ### 4. Channels within servers (1/24/2021, 2 days)
 * Hosts can create channels 
@@ -42,8 +42,8 @@
   * clicking a user in the friend list will open a previous conversation or create a new conversation if it doesn’t already exist
   * clicking a user in a subscriber list will display a pop-up with profile information/direct message form        
   * when the direct message is sent, a new conversation will be created if it doesn’t already exist
-* **Bonus1**: Users can pin and unpin messages to conversation
-* **Bonus2**: Users can search previous messages within the conversation
+* **Bonus 1**: Users can pin and unpin messages to the conversation
+* **Bonus 2**: Users can search previous messages within the conversation
 ### 7. Production README (01/29/2021)
 
 
