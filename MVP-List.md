@@ -5,6 +5,7 @@
 * Users can log in as a guest with a demo account
 * Users have limited functionalities when not logged in
 * Users will be prompted with an error message when login or signup fails
+* **Bonus**: Multiple users can have the same username, but unique tags.
 
 ### 3. Servers (1/22/2021, 2 days)
 * Users can create/delete servers
@@ -22,18 +23,18 @@
   * channel type can be either text or voice
 * Hosts can create collapsible channel categories
 * Hosts can delete/rename channels
-* Hosts can pin messages to the channel
+* **Bonus**: Hosts can pin messages to the channel
 
 ### 5. Live Chat (1/26/2021, 2 days)
 * WebSocket will be utilized for the live chat
 * Each channel and conversation will display a live chat
 * Users can send messages to all subscribed users within a channel or conversation
-* An option to edit/delete/pin a message will be displayed when message is hovered
-  * pinned messages can be accessed through the pin button
-  * clicking on a pinned message will jump to the pinned message within the live chat
+* An option to edit/delete a message will be displayed when message is hovered
 * Users can load previous messages by scrolling
 * Messages will have a timestamp for when it is created or updated
-* **Bonus**: Users can reply to a message by hovering over a message and clicking reply
+* **Bonus**: Users can reply to a message/pin by hovering over a message and clicking reply/pin
+  * pinned messages can be accessed through the pin button
+  * clicking on a pinned message will jump to the pinned message within the live chat
 
 ### 6. Direct Messaging via private servers (1/28/2021, 2 days)'
 * Users can add/delete friends
