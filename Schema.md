@@ -82,10 +82,9 @@
 | created_at      | datetime   | not null                       | Automatically generated timestamp                                    |
 | updated_at      | datetime   | not null                       | Automatically generated timestamp                                    |
 
-* `server_id` references `servers`
 * `user_id` references `users`
 * `subscribeable` references `servers` or `conversations`
-* index on `server_id, user_id`
+* index on `user_id`
 * `belongs_to :subscribeable, polymorphic: true`
   * automatically generates `subscribeable_type, subscribeable_id`
   * automatically generates index on `[subscribeable_type, subscribeable_id], unique: true`
