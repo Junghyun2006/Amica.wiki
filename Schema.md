@@ -36,7 +36,6 @@
 | id          | integer   | not null, primary key           | Channel's unique id                                   |
 | name        | string    | not null                        | Channel's name                                        |
 | server_id   | integer   | not null, indexed, foreign key  | Channel's server id                                   |
-| voice       | boolean   | not null, default false         | Channels have an option between text or voice channel |
 | created_at  | datetime  | not null                        | Automatically generated timestamp                     |
 | updated_at  | datetime  | not null                        | Automatically generated timestamp                     |
 
