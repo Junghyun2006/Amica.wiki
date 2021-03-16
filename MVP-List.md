@@ -20,7 +20,6 @@
 
 ### 4. Channels within servers (1/24/2021, 2 days)
 * Hosts can create channels 
-  * channel type can be either text or voice
 * Hosts can delete/rename channels
 * **Bonus**: Hosts can pin messages to the channel
 
