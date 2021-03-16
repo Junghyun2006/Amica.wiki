@@ -21,6 +21,7 @@
 ### 4. Channels within servers (1/24/2021, 2 days)
 * Hosts can create channels 
 * Hosts can delete/rename channels
+* Each channel has its own live chat
 * **Bonus**: Hosts can pin messages to the channel
 
 ### 5. Live Chat (1/26/2021, 2 days)
