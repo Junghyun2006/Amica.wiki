@@ -49,12 +49,14 @@
 | Column Name | Data Type | Details                        | Description                       |
 |-------------|-----------|--------------------------------|-----------------------------------|
 | id          | integer   | not null, primary key          | id of friendship between users    |
-| friend_id   | integer   | not null, indexed, foreign key | id of Friend                      |
+| friend1_id  | integer   | not null, indexed, foreign key | id of friend 1                    |
+| friend2_id  | integer   | not null, indexed, foreign key | id of friend 2                    |
 | created_at  | datetime  | not null                       | Automatically generated timestamp |
 | updated_at  | datetime  | not null                       | Automatically generated timestamp |
 
-* `friend_id` references `users`
-* index on `friend_id`
+* `friend1_id`and `friend2_id` references `users`
+* index on `friend_id1`
+* index on `friend_id2`
 
 ### conversations
 | Column Name | Data Type | Details               | Description                       |
